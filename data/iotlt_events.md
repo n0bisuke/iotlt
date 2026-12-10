@@ -440,4 +440,5 @@
 | 438 | vol.24 | ビジュアルプログラミングIoTLT | ビジュアルプログラミングIoTLT vol.24 | オンライン | オンライン |  | https://iotlt.connpass.com/event/400538/ | https://togetter.com/li/1470341 | https://speakerdeck.com/1ftseabass/2026-09-24-viotlt-vol24 | 20 | 2026/09/24 | 木 | 20:00~ |
 | 439 |  | 本体 | IoT縛りの勉強会! IoTLT @京王ライナー | 対面 | 京王ライナー 貸切プラン | 東京都新宿区西新宿1丁目1-4 | https://iotlt.connpass.com/event/410319/ |  | https://speakerdeck.com/poropinai1966/fukui-20261031-iotlt<br>https://speakerdeck.com/robinhood205/hanashikakeru-dakede-reitouko-no-ondo-kanri | 22 | 2026/10/31 | 土 | 10:30~ |
 | 440 |  | その他 | IoAT賞審査会2026 #ヒーローズリーグ | オンライン | YoutubeのIoTLTチャンネル | オンライン | https://iotlt.connpass.com/event/412092/ |  |  | 8 | 2026/11/28 | 土 | 14:00~ |
-| 441 | vol.1 | 本体 | ロボットアーム IoTLT Vol.1 | 対面 | レアゾンHI研 | 〒101-0021 東京都千代田区外神田2丁目4-4 第一電波ビル 801 | https://iotlt.connpass.com/event/414146/ |  |  | 39 | 2026/12/09 | 水 | 19:00~ |
+| 441 | vol.1 | 本体 | ロボットアーム IoTLT Vol.1 | 対面 | レアゾンHI研 | 〒101-0021 東京都千代田区外神田2丁目4-4 第一電波ビル 801 | https://iotlt.connpass.com/event/414146/ |  | https://speakerdeck.com/kitazaki/20261209-robotarm-vol1-kitazaki-v1 | 39 | 2026/12/09 | 水 | 19:00~ |
+| 442 |  | 本体 | IoTLT アドカレ2026年振り返り忘年会 | 対面 | はれぞら | 〒101-0021 東京都千代田区外神田３丁目８−１３ 田口ビル 3F | https://iotlt.connpass.com/event/415776/ |  |  | 3 | 2026/12/26 | 土 | 17:00~ |
