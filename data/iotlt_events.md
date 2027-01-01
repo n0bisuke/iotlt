@@ -442,3 +442,4 @@
 | 440 |  | その他 | IoAT賞審査会2026 #ヒーローズリーグ | オンライン | YoutubeのIoTLTチャンネル | オンライン | https://iotlt.connpass.com/event/412092/ |  |  | 8 | 2026/11/28 | 土 | 14:00~ |
 | 441 | vol.1 | 本体 | ロボットアーム IoTLT Vol.1 | 対面 | レアゾンHI研 | 〒101-0021 東京都千代田区外神田2丁目4-4 第一電波ビル 801 | https://iotlt.connpass.com/event/414146/ |  | https://speakerdeck.com/kitazaki/20261209-robotarm-vol1-kitazaki-v1 | 39 | 2026/12/09 | 水 | 19:30~ |
 | 442 |  | 本体 | IoTLT アドカレ2026年振り返り忘年会 （※日程変更） | 対面 | はれぞら | 〒101-0021 東京都千代田区外神田３丁目８−１３ 田口ビル 3F | https://iotlt.connpass.com/event/415776/ |  |  | 14 | 2026/12/27 | 日 | 17:00~ |
+| 443 |  | 本体 | カレー屋を貸し切ってLT会! IoTLT 2027新年会 | 対面 | METHI（南インド料理） | 神奈川県横浜市青葉区青葉台1-32-34 | https://iotlt.connpass.com/event/417690/ |  |  | 0 | 2027/01/31 | 日 | 18:30~ |
